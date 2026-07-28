@@ -1,2 +1,3 @@
 # apnacollege-demo
-this is my git and git tutorial class
+This is my git and git tutorial class.
+Author - Hasmat sk
